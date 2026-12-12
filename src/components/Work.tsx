@@ -154,7 +154,8 @@ function LineboardDemo() {
     <div className="lb" ref={box} aria-hidden>
       <div className="lb-write" style={{ height: `${split}%` }}>
         <svg viewBox="0 0 300 120" preserveAspectRatio="xMinYMin meet">
-          <path className="lb-ink" d="M14 52c10-26 22-30 26-8s-6 30 4 18 16-30 24-12-4 24 8 10 12-20 22-10 0 20 10 12M120 40c-6 20 0 26 8 8m8 6c4-10 14-10 12 2s-12 10-4-2M172 30v36m-8-20h18M196 58c6-16 18-18 16-2" />
+          {/* "lokesh", in one continuous cursive stroke */}
+          <path className="lb-ink" d="M14 61 C24 51 37 30 35 17 C32 6 19 12 22 32 C23 48 24 66 35 68 C40 61 43 48 50 47 C58 45 61 58 56 65 C50 71 40 66 43 56 C44 49 50 47 56 48 C61 49 63 48 69 45 C76 35 82 22 79 16 C76 9 69 14 70 30 C71 45 71 58 71 69 C74 58 79 48 87 48 C92 48 92 56 82 58 C87 61 89 69 97 68 C105 66 110 58 110 53 C110 48 102 48 100 56 C97 64 102 69 110 68 C115 66 118 56 121 48 C123 56 128 61 126 66 C123 70 118 69 117 66 C123 69 131 66 136 61 C144 48 149 27 147 17 C144 9 136 14 138 30 C139 45 139 58 139 69 C141 56 147 48 152 48 C160 48 157 61 160 66 C161 69 165 69 170 64" />
           <path className="lb-ink lb-ink2" d="M14 92h110M140 92c20-12 40 12 60 0s30-8 44 0" />
         </svg>
         <span className="lb-label mono">write here</span>
